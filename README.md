@@ -1,3 +1,5 @@
+<!-- Uren: werkuren-app voor mijn vader. Gewone HTML, CSS en JavaScript, geen build. Zie CLAUDE.md voor de opbouw. -->
+
 # Uren
 
 Een installeerbare app (PWA) in het Nederlands om de werkuren van medewerkers bij te houden. Gemaakt voor gebruik op de telefoon: grote tekst, grote knoppen, weinig tikken.
